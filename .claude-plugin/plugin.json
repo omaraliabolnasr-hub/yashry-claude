@@ -1,7 +1,7 @@
 {
   "name": "yashry",
   "displayName": "Yashry",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "Find B2B leads, verify work emails and draft personalized outreach. Built for SDRs and B2B growth, marketing and sales agencies.",
   "author": {
     "name": "Yashry",
@@ -13,7 +13,7 @@
   "privacyPolicyUrl": "https://yashry.ai/privacy",
   "termsOfServiceUrl": "https://yashry.ai/terms",
   "supportUrl": "https://yashry.ai/contact",
-  "icon": "./icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "keywords": [
     "b2b-lead-generation",
     "ai-sdr",
