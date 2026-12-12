@@ -1,5 +1,3 @@
-![Yashry](./wordmark.png)
-
 # Yashry for Claude
 
 **Turn your website into a shortlist of B2B buyers and a reason to email each one.**
@@ -15,17 +13,19 @@ Turn a territory into a prospect list. For example, look for UK distributors ope
 
 ## For B2B growth, marketing and sales agencies
 
-Start with one client’s authorized workspace. Turn their positioning, proof points and exclusions into a prospecting brief. Give your client a shortlist to approve, a sample email in their voice and a report that separates verified contacts, replies and meetings. Use a separate conversation and check the connected workspace before switching clients.
+Add a client by website in [Yashry for Agencies](https://yashry.ai/agencies). Each client gets a separate agent, inbox, sender, leads and business memory. Your agency can brand the sign-in page, assign access by client and set client spending limits against one shared credit pool.
+
+Connect Claude to the client you want to work on. Ask for the best buyer segment, a competitor comparison and a shortlist based on that client’s evidence. For your weekly review, share approved summary rows from the [agency report](https://yashry.ai/dashboard/agency/report) with the portfolio skill. It identifies which client needs attention and explains why.
 
 ## Connect Yashry
 
 1. Install the plugin, open **Connectors → Yashry** and select **Connect**.
-2. Sign in to Yashry, verify your email and choose the workspace you own.
+2. Sign in to Yashry, verify your email and choose the right workspace. The workspace owner or an agency owner or admin can connect and approve changes.
 3. Choose **start** in Claude’s slash menu. If your workspace has research or a matching search, ask Claude to use it first.
 
 [Get started with Yashry](https://yashry.ai/claude) · [See pricing](https://yashry.ai/pricing)
 
-## Six sales skills
+## Seven sales skills
 
 | Skill | Try it in Claude |
 | --- | --- |
@@ -35,6 +35,7 @@ Start with one client’s authorized workspace. Turn their positioning, proof po
 | `/yashry:outreach` | Draft one short email about the expansion. Leave it here for review. |
 | `/yashry:brief` | Which buyers replied this week? Who needs an answer today? |
 | `/yashry:agency` | Prepare a client approval brief with the target, exclusions, shortlist and sample email. |
+| `/yashry:portfolio` | Compare these agency report rows. Which client needs attention first, and what should we check? |
 
 ### Claude Code installation
 
@@ -54,9 +55,13 @@ Use `/mcp` to authenticate Yashry. If the connection expires, reconnect and conf
 - **Removal from Yashry.** If Yashry lists your business contact details, email [support@yashry.ai](mailto:support@yashry.ai) to request removal, correction or to object to processing. Include the work email address or professional listing you want us to review.
 - **Unsubscribe from outreach.** Recipients can use the unsubscribe link, use their email app’s unsubscribe control where available, or reply asking to unsubscribe. Yashry records opt-outs on its suppression list and blocks future outreach and follow-ups from that sending business to the opted-out address. The unsubscribe page requires no account.
 
+## Client access and reporting
+
+One connection covers one workspace. To switch clients, connect the intended workspace and verify its website in a fresh chat. Use the Yashry dashboard for client creation, team access, branding, credit caps and agency billing. The portfolio skill works from the aggregate figures you choose to paste. Omit contact details and private correspondence.
+
 ## Data and approvals
 
-Claude sends tool inputs to the Yashry MCP server at `https://yashry.ai/api/mcp`. Depending on the request, those inputs can include your website, business details, prospect filters, record IDs, contact information or email copy. Yashry returns relevant workspace data to Claude, which can include business research, leads, messages, replies, meeting details and credit balances. The plugin contains no local executable or stored credentials. Sign in through Yashry and keep passwords and tokens out of chat.
+Claude sends tool inputs to the Yashry MCP server at `https://yashry.ai/api/mcp`. Depending on the request, those inputs can include your website, business details, prospect filters, record IDs, contact information or email copy. Yashry returns relevant workspace data to Claude, which can include business research, leads, messages, replies, meeting details and credit balances. If you request public web research, Claude can also read public company and competitor pages using its own web tools. Keep private client details out of web searches. The plugin contains no local executable or stored credentials. Sign in through Yashry and keep passwords and tokens out of chat.
 
 Research, lead generation, contact enrichment and email actions can use Yashry credits. Check the estimate and review requested changes in Yashry before approving. A draft written only in chat stays there. Sending requires a connected mailbox. If you want research only, check existing automatic sending settings before starting a new search.
 

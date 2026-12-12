@@ -1,8 +1,8 @@
 {
   "name": "yashry",
   "displayName": "Yashry",
-  "version": "1.2.2",
-  "description": "Find B2B leads, verify work emails and draft personalized outreach. Built for SDRs and B2B growth, marketing and sales agencies.",
+  "version": "1.3.0",
+  "description": "Find B2B leads, verify work emails and draft outreach for your team or clients. Built for SDRs and growth, marketing and sales agencies.",
   "author": {
     "name": "Yashry",
     "email": "support@yashry.ai",
@@ -23,7 +23,9 @@
     "buying-signals",
     "competitor-research",
     "sales-agencies",
-    "growth-marketing"
+    "growth-marketing",
+    "agency-reporting",
+    "client-onboarding"
   ],
   "repository": "https://github.com/omaraliabolnasr-hub/yashry-claude"
 }
