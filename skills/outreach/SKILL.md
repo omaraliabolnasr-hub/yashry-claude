@@ -28,10 +28,14 @@ Example only, assuming the depot opening and service are confirmed:
 > Amira, I saw the Leeds depot is opening this spring. How are you planning to reconcile stock while the first site keeps shipping?
 >
 > We help distribution teams move inventory records in stages so dispatch can stay open. I can share the cutover checklist we use to catch duplicate SKUs before the first transfer. Would that be useful?
+>
+> If you'd prefer no further emails, just reply “unsubscribe.”
 
 A chat draft is unsaved. Do not use `leads.write` for draft-only requests because it can send under existing settings. If the owner specifically wants Yashry to generate a draft using credits, preview `outreach.draft` with a verified to address and intent. For edits to an existing draft use `drafts.edit` with its draftId, subject and body. Re-read before sending.
 
 ## Only for explicit execution requests
+
+The sending business is responsible for the lawful basis and any required consent. Respect unsubscribe replies, suppression and anyone who has asked for no further contact. Tell users that Yashry supplies an unsubscribe mechanism on outbound sales emails. Preserve it on any edit or follow-up. If someone asks to remove their business contact details from Yashry, direct them to support@yashry.ai.
 
 - Check `sending.status` and `outreach.status`. For a missing mailbox use `connections.open` with target mailboxes. For a missing calendar use target calendar only when needed. No mailbox is needed for a chat draft.
 - Show the exact message, recipient, timing and costs before execution. For a reviewed pending draft use `drafts.send` with draftId and when (their_hours or now as chosen). For a thread reply use `inbox.reply` with conversationId and text. For an explicitly requested new one-off message only, use `outreach.send` with to, subject and body. Never substitute one path if another fails. Check for duplicates, holds, permission and opt-outs first. Verify the receipt. Separate scheduled, queued and sent.

@@ -47,6 +47,13 @@ With access to this repository, run these commands in Claude Code.
 
 Use `/mcp` to authenticate Yashry. If the connection expires, reconnect and confirm the business before resuming a search.
 
+## Business contact data and opt-outs
+
+- **Sources.** Yashry finds companies and professional roles on public company websites and other public professional pages. Business contact data providers match a person’s name and employer to a work email address, and verification services check that address. Customers can also supply contacts for their own workspace.
+- **Lawful basis.** For prospect records held in a customer’s workspace, the customer acts as data controller and Yashry processes the records on its instructions. The customer must establish a lawful basis for retaining and using those records. For relevant B2B prospecting this can be documented legitimate interests where permitted, or consent where required. The sender is responsible for complying with applicable email marketing rules.
+- **Removal from Yashry.** If Yashry lists your business contact details, email [support@yashry.ai](mailto:support@yashry.ai) to request removal, correction or to object to processing. Include the work email address or professional listing you want us to review.
+- **Unsubscribe from outreach.** Recipients can use the unsubscribe link, use their email app’s unsubscribe control where available, or reply asking to unsubscribe. Yashry records opt-outs on its suppression list and blocks future outreach and follow-ups from that sending business to the opted-out address. The unsubscribe page requires no account.
+
 ## Data and approvals
 
 Claude sends tool inputs to the Yashry MCP server at `https://yashry.ai/api/mcp`. Depending on the request, those inputs can include your website, business details, prospect filters, record IDs, contact information or email copy. Yashry returns relevant workspace data to Claude, which can include business research, leads, messages, replies, meeting details and credit balances. The plugin contains no local executable or stored credentials. Sign in through Yashry and keep passwords and tokens out of chat.
