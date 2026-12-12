@@ -1,6 +1,6 @@
 ---
-name: outreach
-description: "Use for Yashry email outreach, writing to a selected buyer, reviewing drafts, replying to buyer conversations or setting a recurring search and follow-up schedule."
+name: run-email-outreach
+description: "Draft personalized cold emails and follow-ups, review outreach before sending, or run recurring outbound from your connected mailbox on an approved schedule."
 ---
 
 ## Working with Yashry

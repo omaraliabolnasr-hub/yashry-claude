@@ -1,6 +1,6 @@
 ---
-name: brief
-description: "Use for a Yashry daily sales briefing, replies needing attention, meetings, outreach results, conversion bottlenecks, credit spend or a stalled agent."
+name: review-sales-pipeline
+description: "Get a sales pipeline briefing with leads found, emails sent, replies, meetings, next actions and credit usage. Use it to spot stalled outreach and prioritize replies."
 ---
 
 ## Working with Yashry
@@ -17,7 +17,7 @@ On return call `actions.status` with the original actionId. Pending means reuse 
 
 # What needs attention today?
 
-For comparisons across clients, use /yashry:portfolio with authorized summary rows from the agency report. For one client, identify the workspace and show the reporting window. Label message counts and unique people clearly. The connected activity report uses rolling days, while the portfolio uses calendar days in the agency time zone.
+For comparisons across clients, use /yashry:compare-client-performance with authorized summary rows from the agency report. For one client, identify the workspace and show the reporting window. Label message counts and unique people clearly. The connected activity report uses rolling days, while the portfolio uses calendar days in the agency time zone.
 
 Start with a read-only view. Check `brand.read` and then `report.activity` with days (1–90, default 7) and `outreach.status`. Keep the interactive report available where supported. Use `meetings.list`, `inbox.list` with channel email and `drafts.list` only for relevant context. Use `credits.balance` or `credits.spend` for cost questions. Do not fetch unrelated message bodies or list personal addresses by default.
 

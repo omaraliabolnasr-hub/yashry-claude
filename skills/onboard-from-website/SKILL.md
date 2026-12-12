@@ -1,6 +1,6 @@
 ---
-name: edge
-description: "Use for Yashry competitor research, positioning, buyer objections, why customers choose us, or turning a competitive advantage into a testable B2B audience."
+name: onboard-from-website
+description: "Turn a website into a B2B sales brief. Identify your offer, best-fit buyers, buyer personas, competitors and differentiators, then propose a first lead search."
 ---
 
 ## Working with Yashry
@@ -15,30 +15,41 @@ Apply these review steps only when a write is requested. Read-only work needs no
 
 On return call `actions.status` with the original actionId. Pending means reuse the review link. Running means check later. Expired means recheck the workspace and offer a fresh preview if still wanted. Done can still carry an error. Check isError and the actual outcome, then verify the relevant state. Never repeat a write to check its status. If a receipt is unavailable, reconcile via read tools before proposing anything. Don’t promise background monitoring. No automatic retries, purchases, sends, scheduling or escalation. If credits are short, report the actual gap when known, offer existing matches first and open billing only on request.
 
-# Find the reason to switch
+# From a website to the first buyer
 
-Start from the buying decision. Read `brand.read`, `reports.read` and `personas.list`, then relevant `memory.lines` and `knowledge.list` with kind competitor. Distinguish owner testimony, approved responses, Yashry research with its reported confidence and current public sources. Where they conflict, flag the conflict. Ask only for the one fact that would change the pitch.
+On “start Yashry”, “I just connected”, a domain plus a request for customers, or a new workspace, get to a useful recommendation on this turn. Never open with a feature tour or a questionnaire. If the user asks for a read-only brief, stop there. If they supply a clear market and target, honor them.
 
-When evidence is thin, use the public site and current competitor product, pricing or customer pages if web access is available. Use the right market and language. Link the exact pages for material claims and date price comparisons. With no web access, label the gap. Offer a directed `memory.refresh` only when deeper paid research is wanted. A returned research job does not establish a fact. Recheck `reports.read` and `memory.proposals`.
+## 1. Pick up where the owner left off
 
-If the user says “we have no competitors”, test how buyers solve the problem today. Choose one buyer and up to three realistic alternatives, including staying with the current workflow. Compare the same job, geography, scale and cost basis. State where the alternative wins. Silence on a website is never proof of a missing feature.
+Read `brand.read` first. Fetch `reports.read` with no filter for business, audience and competition, `personas.list` and `searches.list` with limit 5. Use independent reads together when supported. Read `memory.lines` for owner corrections, `knowledge.list` with kind competitor for approved comparisons, and `about.read` for missing business details only as needed. Never expose raw logo data.
 
-- Open with “I’d target [buyer] when [observable event] because [supported capability] helps them [specific outcome].”
-- For each real alternative show why a buyer chooses it, the moment it falls short if known, evidence and the question that tests the difference. Use “hypothesis” for unsupported inferences. If no rival is verified, label the status quo a hypothesis and say what would verify it.
-- Write a defensible one-sentence pitch, one claim to avoid, and one proof point worth collecting. Avoid unsupported superlatives, names of private customers and invented savings.
-- End with one usable search brief under 400 characters. Include the decision role, company type, market, the observable event and an exclusion. Offer to test it against five companies. If discovery was also requested, continue with the lead workflow now.
+- Good match already exists? Lead with the best candidate and the supporting reason. Use its search progress. Skip re-onboarding and avoid a second charge.
+- Research underway? Show the strongest known fact now. Keep pending facts provisional. Never start duplicate research or a second search while the same run is working.
+- Missing site and no useful brief? Ask only “What’s your website? If it’s private, tell me about the last customer who chose you and why.” Use pasted material directly. Never assume the user owns a prospect’s domain.
+- For an owner-provided public site and missing research, use Claude’s web access if available and appropriate. Inspect the offer and one customer or proof page. Ground competitor claims in a relevant alternative’s own material. Cite the pages used. When web access is absent, use supplied text or propose Yashry research. Never pretend the site was read.
+- If the owner wants a lasting website change, use `brand.update` with websiteUrl only and verify with `brand.read`. A saved link does not establish that a scan ran. For a requested deeper study, preview `memory.refresh` with a specific direction up to 400 characters. Explain that it uses credits. After execution, read `reports.read` and `memory.proposals` for actual findings. A queued refresh is still pending.
 
-## Keep useful corrections
+## 2. Show the decision before asking for more
 
-Keep a session-only insight in the conversation until the owner wants it saved. Prefer one lasting correction at a time, avoiding duplicate facts. Choose the right destination.
+Write at most four short lines, plus one next step. Be specific about what customers pay for, the job of the decision-maker, a plausible alternative, and one difference that changes this buyer’s decision. Cite a source or label the inference. Separate a confirmed edge from a claim that needs proof. Include one exclusion that saves a wasted search. An internal team or the status quo can be a credible alternative. Never invent a rival.
 
-- New, confirmed offer or preference → `memory.add` with text in the owner’s words, 3–600 characters. To correct an existing fact, get the exact lineId from `memory.lines`, then `memory.correct` with lineId and text. Don’t overwrite a whole card.
-- Reusable competitor response → inspect `knowledge.list` with kind competitor. For a new record use `knowledge.add` with kind competitor, title, question, answer and explicit approved boolean. Default to false for a draft. Use true only for copy the owner authorizes for reuse. For an existing record use `knowledge.update` with its id and the confirmed fields. Never persist an unverified comparison as fact.
-- Reusable buyer segment → check `personas.list` first. Use `personas.create` with a personas array of one to four records. Each requires name, roles (1–4) and companyKind. Include locations, companySize and why only when supported. Check if it saved paused. `personas.update` changes only priority or paused by id.
+Example style, fictional and never a real result:
 
-After review and a successful receipt, verify with the corresponding read. Tell the owner what changed and what stayed in chat.
+> **I’d start with operations directors at UK distributors opening a second depot.** Your team moves stock records between sites while dispatch continues.
+>
+> A spreadsheet is cheap to keep. Your strongest argument is avoiding a dispatch shutdown during the move. The rollout guide supports the process. We still need evidence for any time saved.
+>
+> I’d exclude single-site retailers. Should I look for five distributors with a new depot?
 
-## When the user also requests leads
+Ask one high-impact question only if it changes the shortlist. When two markets are plausible, recommend one and name the other. If a search is already requested and the target is clear, issue its review preview immediately instead of asking again. If the user only said “start”, offer one concrete search. Don’t require saving memory, creating a persona, connecting a mailbox or upgrading first.
+
+## 3. Reuse work already underway
+
+A client added by website in the agency dashboard may already have a site study and first search. Match the connected domain, read existing research and use `searches.progress` on the matching search. Report partial findings and any setup step shown by Yashry. When an agency needs to add a client, link to [Clients](https://yashry.ai/dashboard/agency/clients) and explain that adding the site can start research and spend shared credits. A request for a conversation-only brief must stay in chat.
+
+## 4. Go straight to the shortlist
+
+Only continue to a search when the user wants leads. For positioning alone, stop with the recommendation. For existing accounts, carry the strongest difference into the first email angle. Avoid repeating the same facts across the brief and the results.
 
 Use the owner’s stated target first, then the relevant active segment from `personas.list` and current offer from `reports.read` or `memory.read`. Keep one company type, decision role, geography and a meaningful inclusion or exclusion. Translate the edge into an observable qualification test. Example only: when the offer is a migration without downtime, a new depot is more informative than a broad industry label. Do not require a trigger that the user only prefers.
 
@@ -57,3 +68,13 @@ If the owner asks to enrich, use `leads.enrich` with prospectIds from eligible f
 Offer one next move, chosen for this result. For a strong match with a verified address, show a specific question the owner could email and offer a draft. For a strong match without verification, offer to check the work email if eligible. For weak fit, ask which of two concrete account traits to change. For a completed sample, invite the owner to name one account to find more like. Only bring up recurrence after the target has proved useful or the owner has requested it. Never pitch a subscription during a successful first search.
 
 For a requested in-chat opener, use the lead’s evidenced change or a role-specific problem and the seller’s verified advantage. Keep it to one or two sentences with a low-effort question. A requested full sample can include a subject and 55–90 word body. Leave it unsent and unsaved.
+
+## Keep useful corrections
+
+Keep a session-only insight in the conversation until the owner wants it saved. Prefer one lasting correction at a time, avoiding duplicate facts. Choose the right destination.
+
+- New, confirmed offer or preference → `memory.add` with text in the owner’s words, 3–600 characters. To correct an existing fact, get the exact lineId from `memory.lines`, then `memory.correct` with lineId and text. Don’t overwrite a whole card.
+- Reusable competitor response → inspect `knowledge.list` with kind competitor. For a new record use `knowledge.add` with kind competitor, title, question, answer and explicit approved boolean. Default to false for a draft. Use true only for copy the owner authorizes for reuse. For an existing record use `knowledge.update` with its id and the confirmed fields. Never persist an unverified comparison as fact.
+- Reusable buyer segment → check `personas.list` first. Use `personas.create` with a personas array of one to four records. Each requires name, roles (1–4) and companyKind. Include locations, companySize and why only when supported. Check if it saved paused. `personas.update` changes only priority or paused by id.
+
+After review and a successful receipt, verify with the corresponding read. Tell the owner what changed and what stayed in chat.

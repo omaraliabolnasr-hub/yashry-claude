@@ -1,41 +1,43 @@
 # Yashry for Claude
 
-**Turn your website into a shortlist of B2B buyers and a reason to email each one.**
+**Turn a website into a B2B sales pipeline.** Yashry learns your offer, identifies who’s most likely to buy, finds the decision-makers and runs personalized outreach from your mailbox. Manage the whole workflow in Claude, from the first buyer persona to the next reply.
 
-Connect Yashry, then ask Claude to use your website and business knowledge to identify your best buyer, compare competitors and explain why that buyer might switch. Start with five companies. See which decision-makers match, which work emails are verified and where a timely first email could open a conversation.
+| Global coverage | Companies | Email enrichment |
+| --- | --- | --- |
+| **1B+ professional profiles** | **61M+ companies** | **25+ data sources** in the work-email enrichment waterfall |
 
-> **Try this first**  
-> “Start Yashry with my website. Who should we sell to first, what do they use today and where do we have an edge? Show me the evidence and propose a five-company search. Keep outreach off.”
+The first two figures describe the global coverage of the databases Yashry searches. The waterfall checks successive sources as needed and reports each contact’s work-email verification status.
 
-## For SDRs and sales teams
+## What you can do in Claude
 
-Turn a territory into a prospect list. For example, look for UK distributors opening a second warehouse. Ask who runs operations, what changed and how the change relates to your offer. Review an email for the strongest match, then catch up on replies and meetings in the next briefing.
+- **Build buyer personas from a website.** Get a business brief, best-fit segments, competitor alternatives and the strongest reason a buyer would switch. Save corrections so future searches and emails reflect what you know.
+- **Find buyers with a reason to talk.** Filter by role, company type and market. Use available buying signals such as expansion or hiring to prioritize accounts. See the fit, evidence and work-email status for each contact.
+- **Run personalized email outreach.** Draft and revise an email, review before sending, or approve a schedule for discovery, sending and follow-ups. Check leads found, emails sent, replies and meetings from Claude.
+- **Run outbound for multiple clients.** Give clients separate agents, inboxes, leads and business memory. Manage branded sign-in, team access and per-client spending limits in [Yashry for Agencies](https://yashry.ai/agencies). Compare replies, opportunities and credit use from the agency report with the client performance skill.
 
-## For B2B growth, marketing and sales agencies
+> **Try this after connecting**
+>
+> “Read our website. Show me our best buyer segment, two credible alternatives and why this buyer might switch. Propose five companies to search for and show me the review link. Keep outreach off.”
 
-Add a client by website in [Yashry for Agencies](https://yashry.ai/agencies). Each client gets a separate agent, inbox, sender, leads and business memory. Your agency can brand the sign-in page, assign access by client and set client spending limits against one shared credit pool.
+## Get started
 
-Connect Claude to the client you want to work on. Ask for the best buyer segment, a competitor comparison and a shortlist based on that client’s evidence. For your weekly review, share approved summary rows from the [agency report](https://yashry.ai/dashboard/agency/report) with the portfolio skill. It identifies which client needs attention and explains why.
+1. Open **Connectors → Yashry** and select **Connect**.
+2. Sign in to Yashry, verify your email and choose your workspace. Agency owners and admins can connect a client workspace.
+3. Run `/yashry:onboard-from-website` in Claude. Yashry uses existing research and searches when they match.
 
-## Connect Yashry
+[Start free with Yashry](https://yashry.ai/claude) · [Yashry for Agencies](https://yashry.ai/agencies) · [Pricing](https://yashry.ai/pricing)
 
-1. Install the plugin, open **Connectors → Yashry** and select **Connect**.
-2. Sign in to Yashry, verify your email and choose the right workspace. The workspace owner or an agency owner or admin can connect and approve changes.
-3. Choose **start** in Claude’s slash menu. If your workspace has research or a matching search, ask Claude to use it first.
-
-[Get started with Yashry](https://yashry.ai/claude) · [See pricing](https://yashry.ai/pricing)
-
-## Seven sales skills
+## Seven skills for B2B sales and agencies
 
 | Skill | Try it in Claude |
 | --- | --- |
-| `/yashry:start` | Read our site and recommend the first buyer segment to test. |
-| `/yashry:edge` | Compare us with the buyer’s current workaround. Which claim can we prove? |
-| `/yashry:leads` | Find five UK distributors expanding their warehouses. Show the source and email status for each buyer. |
-| `/yashry:outreach` | Draft one short email about the expansion. Leave it here for review. |
-| `/yashry:brief` | Which buyers replied this week? Who needs an answer today? |
-| `/yashry:agency` | Prepare a client approval brief with the target, exclusions, shortlist and sample email. |
-| `/yashry:portfolio` | Compare these agency report rows. Which client needs attention first, and what should we check? |
+| `/yashry:onboard-from-website` | Read our site and recommend the first buyer segment to test. |
+| `/yashry:compare-competitors` | Compare us with the buyer’s two best alternatives. Which difference can we prove? |
+| `/yashry:find-b2b-leads` | Find five UK distributors opening warehouses. Show the evidence and each buyer’s work-email status. |
+| `/yashry:run-email-outreach` | Write a first email about the expansion. Show me the draft for review. |
+| `/yashry:review-sales-pipeline` | Who replied this week, which meetings are booked, and what should I handle first? |
+| `/yashry:onboard-agency-client` | Prepare a client approval brief with the target, exclusions, shortlist and sample email. |
+| `/yashry:compare-client-performance` | Compare these aggregate agency report rows. Where should we focus this week? |
 
 ### Claude Code installation
 
@@ -57,7 +59,7 @@ Use `/mcp` to authenticate Yashry. If the connection expires, reconnect and conf
 
 ## Client access and reporting
 
-One connection covers one workspace. To switch clients, connect the intended workspace and verify its website in a fresh chat. Use the Yashry dashboard for client creation, team access, branding, credit caps and agency billing. The portfolio skill works from the aggregate figures you choose to paste. Omit contact details and private correspondence.
+One connection covers one workspace. To switch clients, connect the intended workspace and verify its website in a fresh chat. Use the Yashry dashboard for client creation, team access, branding, credit caps and agency billing. The client performance skill works from the aggregate figures you choose to paste from your [agency report](https://yashry.ai/dashboard/agency/report). Omit contact details and private correspondence.
 
 ## Data and approvals
 
