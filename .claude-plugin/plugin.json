@@ -1,0 +1,29 @@
+{
+  "name": "yashry",
+  "displayName": "Yashry",
+  "version": "1.2.0",
+  "description": "Find B2B leads, verify work emails and draft personalized outreach. Built for SDRs and B2B growth, marketing and sales agencies.",
+  "author": {
+    "name": "Yashry",
+    "email": "support@yashry.ai",
+    "url": "https://yashry.ai"
+  },
+  "homepage": "https://yashry.ai/claude",
+  "documentationUrl": "https://yashry.ai/claude",
+  "privacyPolicyUrl": "https://yashry.ai/privacy",
+  "termsOfServiceUrl": "https://yashry.ai/terms",
+  "supportUrl": "https://yashry.ai/contact",
+  "icon": "./icon.png",
+  "keywords": [
+    "b2b-lead-generation",
+    "ai-sdr",
+    "sales-prospecting",
+    "email-outreach",
+    "contact-enrichment",
+    "buying-signals",
+    "competitor-research",
+    "sales-agencies",
+    "growth-marketing"
+  ],
+  "repository": "https://github.com/omaraliabolnasr-hub/yashry-claude"
+}

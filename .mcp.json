@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "Yashry": {
+      "type": "http",
+      "url": "https://yashry.ai/api/mcp"
+    }
+  }
+}

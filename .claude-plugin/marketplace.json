@@ -1,0 +1,16 @@
+{
+  "name": "yashry-plugins",
+  "owner": {
+    "name": "Yashry",
+    "email": "support@yashry.ai"
+  },
+  "plugins": [
+    {
+      "name": "yashry",
+      "displayName": "Yashry",
+      "source": "./",
+      "description": "Find B2B leads, verify work emails and draft personalized outreach. Built for SDRs and B2B growth, marketing and sales agencies.",
+      "category": "productivity"
+    }
+  ]
+}
